@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Auqood 2026 Interactive Catalog</title>
+    <meta
+      name="description"
+      content="Interactive scroll experience for Auqood Industrial Co. 2026 catalog."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="progress-track" aria-hidden="true">
+      <span id="scrollProgress"></span>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="#page-1" aria-label="Auqood catalog home">
+        <span class="brand-mark">A</span>
+        <span>
+          <strong>Auqood</strong>
+          <small>2026 Catalog</small>
+        </span>
+      </a>
+
+      <nav class="controls" aria-label="Catalog controls">
+        <button id="prevPage" class="icon-button" type="button" aria-label="السابق">
+          <span aria-hidden="true">‹</span>
+        </button>
+        <button id="overviewToggle" class="text-button" type="button">الفهرس</button>
+        <button id="nextPage" class="icon-button" type="button" aria-label="التالي">
+          <span aria-hidden="true">›</span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <section id="page-1" class="hero scene" data-page="1">
+        <img src="assets/pages/page-01.jpg" alt="Auqood catalog cover" />
+        <div class="hero-copy">
+          <p>شركة عقود الصناعية</p>
+          <h1>Auqood 2026</h1>
+          <a href="#page-2">ابدأ التصفح</a>
+        </div>
+      </section>
+
+      <section class="chapter-strip" aria-label="Catalog pages">
+        <p>كتالوج أحواض وأكريليك بتجربة تمرير تفاعلية</p>
+        <span id="pageStatus">01 / 30</span>
+      </section>
+
+      <div id="catalogScenes" class="catalog-scenes" aria-live="polite"></div>
+    </main>
+
+    <aside id="sideNav" class="side-nav" aria-label="Pages"></aside>
+
+    <div id="overview" class="overview" aria-hidden="true">
+      <div class="overview-panel" role="dialog" aria-modal="true" aria-label="فهرس الصفحات">
+        <div class="overview-head">
+          <h2>الفهرس</h2>
+          <button id="overviewClose" class="icon-button" type="button" aria-label="إغلاق">
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <div id="thumbGrid" class="thumb-grid"></div>
+      </div>
+    </div>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true">
+      <button id="lightboxClose" class="icon-button lightbox-close" type="button" aria-label="إغلاق">
+        <span aria-hidden="true">×</span>
+      </button>
+      <img id="lightboxImage" alt="" />
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
